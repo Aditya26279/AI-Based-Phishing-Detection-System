@@ -1,0 +1,5 @@
+{
+  "from": "office@amber.example",
+  "subject": "Agenda for Thursday",
+  "body": "The agenda is at https://office.amber.example/agenda."
+}

@@ -1,0 +1,19 @@
+# Node dependencies and test reports
+node_modules/
+/coverage/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Inbox messages, scan receipts, and locally trained models
+/queue/
+/models/
+/data/new-model.json
+
+# Logs, temporary files, and OS metadata
+*.log
+.*.tmp
+.DS_Store
+Thumbs.db

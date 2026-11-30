@@ -1,0 +1,44 @@
+{"label":0,"message":{"from":"ops@northwind.example","subject":"Tuesday maintenance","body":"Maintenance starts at 19:00. No action is required."}}
+{"label":0,"message":{"from":"people@juniper.example","subject":"Benefits handbook","body":"The updated handbook is at https://people.juniper.example/benefits."}}
+{"label":0,"message":{"from":"team@elm.example","subject":"Weekly recap","body":"The demo is ready. Slides: https://slides.papertrail.example/quarterly"}}
+{"label":0,"message":{"from":"dispatch@river.example","subject":"Delivery window","body":"A parcel is scheduled between two and four."}}
+{"label":0,"message":{"from":"support@marina.example","subject":"Password reset requested","body":"If you requested a password reset, continue through https://marina.example/account. Otherwise ignore this message."}}
+{"label":0,"message":{"from":"billing@rooftop.example","subject":"Monthly invoice","body":"Your invoice is attached in the billing portal. No payment is pending."}}
+{"label":0,"message":{"from":"security@oriole.example","subject":"Sign-in notice","body":"We detected a sign-in from a device you have used before. No action needed."}}
+{"label":0,"message":{"from":"events@linen.example","subject":"Workshop starts tomorrow","body":"Confirm attendance at https://events.linen.example/workshop."}}
+{"label":0,"message":{"from":"sales@beacon.example","subject":"Refund issued","body":"A refund has been issued to your original method of payment."}}
+{"label":0,"message":{"from":"accounts@stone.example","subject":"Updated terms","body":"Terms: https://stone.example/legal/terms."}}
+{"label":0,"message":{"from":"editor@horizon.example","subject":"Draft for review","body":"Please review the draft and leave comments before Friday."}}
+{"label":0,"message":{"from":"help@fern.example","subject":"Do not share your security code","body":"A reminder for your account. We will never ask you to disclose a security code."}}
+{"label":0,"message":{"from":"updates@cloudline.example","subject":"Action required for training","body":"Sign in to https://learn.cloudline.example/courses to complete the assigned training."}}
+{"label":0,"message":{"from":"ticket@ibis.example","subject":"Confirmation number","body":"Your reservation is confirmed. Reply to this email if you need help.","replyTo":"replies@servicedesk.example"}}
+{"label":0,"message":{"from":"news@bloom.example","subject":"Limited time registration","body":"Register for the spring meetup at https://bloom.example/meeting."}}
+{"label":0,"message":{"from":"research@lichen.example","subject":"Legacy test endpoint","body":"The old documentation is still served at http://archive.lichen.example/notes."}}
+{"label":0,"message":{"from":"tour@maple.example","subject":"Museum schedule","body":"See https://xn--bcher-kva.example/visit for the tour schedule."}}
+{"label":0,"message":{"from":"it@meadow.example","subject":"Planned security drill","body":"The urgent incident drill ends at 4 PM. Use your normal dashboard if asked about passwords."}}
+{"label":0,"message":{"from":"shop@sequoia.example","subject":"Invoice receipt","body":"Your receipt is available at https://sequoia.example/receipts/July-31. No action required."}}
+{"label":0,"message":{"from":"invoices@rook.example","subject":"Billing notification","body":"Please confirm the mailing address at https://rook.example/account/billing."}}
+{"label":0,"message":{"from":"dev@heron.example","subject":"Test server addresses","body":"QA status pages are at http://192.0.2.7/status and https://dev.heron.example/status."}}
+{"label":0,"message":{"from":"finance@lattice.example","subject":"Wire transfer policy","body":"Our internal policy describes approval steps for any wire transfer."}}
+{"label":1,"message":{"from":"help@alder.example","subject":"Final warning","body":"Your mailbox is locked. Verify your mailbox and enter credentials now: http://access-check.example/verify","replyTo":"queue@dropvault.example"}}
+{"label":1,"message":{"from":"billing@quartz.example","subject":"Unpaid invoice","body":"Update your billing at https://billing-renewal-check-help.example/update or access will be suspended."}}
+{"label":1,"message":{"from":"team@glacier.example","subject":"Sign in to view your shared file","body":"Open the link and enter your password: https://share-preview.example/documents."}}
+{"label":1,"message":{"from":"finance@orchid.example","subject":"Urgent payment change","body":"Submit new bank details at http://192.0.2.55/payout within 2 hours.","replyTo":"invoice@collect.example"}}
+{"label":1,"message":{"from":"admin@compass.example","subject":"Verify your identity","body":"Verify your identity at https://compass.example@identity-recheck.example/verify or your account will be locked."}}
+{"label":1,"message":{"from":"offers@summit.example","subject":"Refund expires today","body":"Confirm payment details at http://refund-claim.example/start."}}
+{"label":1,"message":{"from":"payroll@weave.example","subject":"Payroll update","body":"Submit your bank details to enroll at https://secure.pay.roll.update.forms.example/confirm.","replyTo":"replies@formdrop.example"}}
+{"label":1,"message":{"from":"support@ivory.example","subject":"New security code required","body":"Sign in and provide your security code at https://xn--bcher-kva.example/reverify."}}
+{"label":1,"message":{"from":"help@coral.example","subject":"Immediate access review","body":"Click https://session-update.example/review and enter your one-time passcode."}}
+{"label":1,"message":{"from":"files@cedar.example","subject":"Document ready for signing","body":"Open this link to log in: https://download.confirm.access.login.files.example/file"}}
+{"label":1,"message":{"from":"accounts@mint.example","subject":"Final notice","body":"Confirm your account password today using https://mint.example@session-reset.example/secure.","replyTo":"help@external.queue.example"}}
+{"label":1,"message":{"from":"team@marsh.example","subject":"Payroll administrator request","body":"Buy gift cards immediately and reply with the numbers.","replyTo":"receipts@handoff.example"}}
+{"label":1,"message":{"from":"billing@fir.example","subject":"New payment destination","body":"Update payment details at https://payment-reissue-support-desk.example/start."}}
+{"label":1,"message":{"from":"security@crane.example","subject":"Password update","body":"Sign in at http://198.51.100.20/account to reset your password."}}
+{"label":1,"message":{"from":"it@lotus.example","subject":"Action required","body":"Enter credentials at https://access-login.example/release or your account will be suspended."}}
+{"label":1,"message":{"from":"registry@flint.example","subject":"New tax refund","body":"To claim the refund, enter your payment details at https://refund-review.example/claim.","replyTo":"intake@redirect.example"}}
+{"label":1,"message":{"from":"team@birch.example","subject":"Shared notes","body":"Sign in at https://files.birch.example@reader-access.example to view."}}
+{"label":1,"message":{"from":"ops@ravine.example","subject":"Identity check","body":"Verify your identity immediately at https://account.validate.now.service.pages.example/submit."}}
+{"label":1,"message":{"from":"desk@ripple.example","subject":"Urgent password reset","body":"Reset your password at https://mailbox-safe-restore-check.example/auth or lose access.","replyTo":"service@forms.example"}}
+{"label":1,"message":{"from":"events@boulder.example","subject":"Ticket refund","body":"Confirm bank details through https://account-refund.example/pay and provide the security code."}}
+{"label":1,"message":{"from":"payroll@foam.example","subject":"Account update","body":"Log in at https://payroll.foam.example/id and enter your security code to unlock payment."}}
+{"label":1,"message":{"from":"admin@starlight.example","subject":"Credentials required","body":"Please confirm credentials with the support team.","replyTo":"respond@outsourced.example"}}

@@ -1,0 +1,14 @@
+{"label":0,"message":{"from":"office@amber.example","subject":"Agenda for Thursday","body":"The agenda is at https://office.amber.example/agenda."}}
+{"label":0,"message":{"from":"help@fog.example","subject":"A password reset was requested","body":"If this was you, use https://fog.example/account to reset your password."}}
+{"label":0,"message":{"from":"announcements@pebble.example","subject":"Partner webinar","body":"Join us at https://live.harborlight.example/meets next week."}}
+{"label":0,"message":{"from":"security@tundra.example","subject":"Urgent maintenance window","body":"Server replacement takes place tonight. No action is needed."}}
+{"label":0,"message":{"from":"booking@tide.example","subject":"Refund processed","body":"The refund was credited to your account. Reply for help.","replyTo":"support@fulfillment.example"}}
+{"label":0,"message":{"from":"docs@trail.example","subject":"Sign in to the partner desk","body":"Sign in at https://workspace.partnerdesk.example to view the official training material."}}
+{"label":0,"message":{"from":"it@brook.example","subject":"Urgent account maintenance","body":"Sign in at https://brook.example/maintenance within 2 hours to confirm the scheduled update."}}
+{"label":1,"message":{"from":"portal@sycamore.example","subject":"Final warning about your mailbox","body":"Enter your password to restore service at http://203.0.113.8/restore.","replyTo":"intake@sycamore-service.example"}}
+{"label":1,"message":{"from":"team@reef.example","subject":"Your balance expires today","body":"Confirm payment details to redeem your refund at https://refund-tracking-help-center.example/claim."}}
+{"label":1,"message":{"from":"desk@velvet.example","subject":"Shared records","body":"Sign in at https://velvet.example@records-access.example/view."}}
+{"label":1,"message":{"from":"pay@delta.example","subject":"Change of bank details","body":"Submit bank details at https://payments.new.holder.claims.forms.example/submit.","replyTo":"money@separate.example"}}
+{"label":1,"message":{"from":"help@limestone.example","subject":"Verify your account","body":"Verify your account and provide your security code immediately."}}
+{"label":1,"message":{"from":"assistant@prairie.example","subject":"A favor for the team","body":"Please get gift cards for the project by tomorrow."}}
+{"label":1,"message":{"from":"admin@silverpine.example","subject":"Account notice","body":"Enter your password at https://silverpine.example/profile."}}

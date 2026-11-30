@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "algorithm": "logistic-regression",
+  "features": [
+    "externalLink",
+    "insecureLink",
+    "ipHost",
+    "urlUserInfo",
+    "internationalHost",
+    "complexHost",
+    "longLink",
+    "replyMismatch",
+    "urgency",
+    "credential",
+    "payment",
+    "credentialAction",
+    "paymentAction",
+    "urgentAction"
+  ],
+  "intercept": -3.278559799516159,
+  "weights": [
+    1.606501828102078,
+    0.09399990185499808,
+    -0.012109874254800318,
+    0.33989506566085825,
+    -0.26447587809462203,
+    0.6969501295779057,
+    0,
+    1.7665436025978223,
+    0.992329368796763,
+    1.6607256835602857,
+    1.273520982752571,
+    1.676370384305226,
+    1.0944137705264405,
+    0.6249306680629672
+  ]
+}

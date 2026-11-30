@@ -1,0 +1,6 @@
+{
+  "from": "portal@sycamore.example",
+  "subject": "Final warning about your mailbox",
+  "body": "Enter your password to restore service at http://203.0.113.8/restore.",
+  "replyTo": "intake@sycamore-service.example"
+}

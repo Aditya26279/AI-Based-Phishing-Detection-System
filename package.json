@@ -1,0 +1,13 @@
+{
+  "name": "phishguard",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "train": "node src/cli.js train data/demo-train.jsonl data/model.json data/demo-holdout.jsonl",
+    "start": "node src/cli.js serve",
+    "worker": "node src/cli.js worker queue/inbox queue/results --watch"
+  }
+}
